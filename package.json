@@ -1,0 +1,16 @@
+{
+  "name": "y",
+  "version": "1.0.0",
+  "description": "Testes Fullstack tcheche",
+  "license": "ISC",
+  "author": "Kusma Leonardo LIghting",
+  "type": "commonjs",
+  "main": "y",
+  "scripts": {
+    "test": "y"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "node": "^22.19.0"
+  }
+}
